@@ -146,6 +146,22 @@
     <starttime>2026-12-16T18:01:00+02:00</starttime>
     <endtime>2026-12-18T18:00:00+02:00</endtime>
   </incident>
+  <incident id="tln-opinfo-356438-1">
+    <creationtime>2026-12-01T16:59:12+02:00</creationtime>
+    <source>
+      <reference>opinfo.tallinn.ee</reference>
+      <name>Tallinna operatiivinfo</name>
+      <url>https://opinfo.tallinn.ee/menetlus/145728?objekt_id=356438</url>
+    </source>
+    <type>ROAD_CLOSED</type>
+    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
+    <description>Ehitustööd</description>
+    <street>F. R. Kreutzwaldi</street>
+    <polyline>59.435056 24.768918 59.434806 24.768803 59.434474 24.768642 59.434372 24.768595</polyline>
+    <direction>BOTH_DIRECTIONS</direction>
+    <starttime>2026-12-09T09:30:00+02:00</starttime>
+    <endtime>2026-12-13T23:00:00+02:00</endtime>
+  </incident>
   <incident id="tln-opinfo-356845-1">
     <creationtime>2026-11-25T14:10:38+02:00</creationtime>
     <source>
