@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T16:07:49+02:00",
+ "generated": "2026-12-01T16:37:57+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -132,6 +132,25 @@
    },
    "waze_map": {
     "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.400132&lon=24.700827"
+   },
+   "feed": null
+  },
+  {
+   "id": "tln-opinfo-358580-1",
+   "status": "unmatched",
+   "opinfo": {
+    "street": "Allveelaeva tänav",
+    "address": "Allveelaeva tänav",
+    "start": "2026-12-02T11:30:00+02:00",
+    "end": "2026-12-02T13:00:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/146318?objekt_id=358580"
+   },
+   "etak": {
+    "result": "suletud ala on tänava 'Allveelaeva tänav' kõrval, mitte sellel (15 m telgjoonest, tõenäoliselt kõrvaltee või sissesõit)"
+   },
+   "waze_map": {
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.451553&lon=24.733109"
    },
    "feed": null
   },
