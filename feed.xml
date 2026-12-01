@@ -162,7 +162,7 @@
     <starttime>2026-11-30T08:00:00+02:00</starttime>
     <endtime>2026-12-09T17:00:00+02:00</endtime>
   </incident>
-  <incident id="tln-opinfo-356901-1">
+  <incident id="tln-opinfo-356901-1-r2">
     <creationtime>2026-12-01T09:57:06+02:00</creationtime>
     <source>
       <reference>opinfo.tallinn.ee</reference>
@@ -176,7 +176,7 @@
     <polyline>59.421007 24.753316 59.421116 24.753274 59.421776 24.752995 59.421889 24.752948 59.422437 24.752711 59.422653 24.752617 59.423049 24.752448</polyline>
     <direction>BOTH_DIRECTIONS</direction>
     <starttime>2026-11-02T00:00:00+02:00</starttime>
-    <endtime>2026-12-01T10:27:12+02:00</endtime>
+    <endtime>2026-12-01T18:00:00+02:00</endtime>
   </incident>
   <incident id="tln-opinfo-356903-1">
     <creationtime>2026-12-01T09:57:06+02:00</creationtime>
