@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T12:20:29+02:00",
+ "generated": "2026-12-02T12:38:26+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -18,44 +18,6 @@
    },
    "waze_map": {
     "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.403176&lon=24.628561"
-   },
-   "feed": null
-  },
-  {
-   "id": "tln-opinfo-355273-1",
-   "status": "unmatched",
-   "opinfo": {
-    "street": "Kolde pst",
-    "address": "Kolde pst 80",
-    "start": "2026-11-09T09:00:00+02:00",
-    "end": "2026-12-04T17:00:00+02:00",
-    "full_closure": true,
-    "url": "https://opinfo.tallinn.ee/menetlus/134689?objekt_id=355273"
-   },
-   "etak": {
-    "result": "tänavat 'Kolde pst' ei leitud 40 m raadiuses (lähedal: Pelgulinn - Tee 10, Pelgulinn - Tee 6, Pelgulinn - Tee 7, Pelgulinn - Tee 8)"
-   },
-   "waze_map": {
-    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.441252&lon=24.701237"
-   },
-   "feed": null
-  },
-  {
-   "id": "tln-opinfo-355581-1",
-   "status": "unmatched",
-   "opinfo": {
-    "street": "Kolde pst",
-    "address": "Kolde pst 76",
-    "start": "2026-11-11T08:00:00+02:00",
-    "end": "2026-12-04T18:00:00+02:00",
-    "full_closure": true,
-    "url": "https://opinfo.tallinn.ee/menetlus/134689?objekt_id=355581"
-   },
-   "etak": {
-    "result": "tänavat 'Kolde pst' ei leitud 40 m raadiuses (lähedal: Pelgulinn - Tee 10, Pelgulinn - Tee 9)"
-   },
-   "waze_map": {
-    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.440816&lon=24.703691"
    },
    "feed": null
   },
@@ -94,6 +56,25 @@
    },
    "waze_map": {
     "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.400132&lon=24.700827"
+   },
+   "feed": null
+  },
+  {
+   "id": "tln-opinfo-358714-1",
+   "status": "unmatched",
+   "opinfo": {
+    "street": "Sõle tn",
+    "address": "Sõle tn 37",
+    "start": "2026-12-02T08:00:00+02:00",
+    "end": "2026-12-02T19:00:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/134689?objekt_id=358714"
+   },
+   "etak": {
+    "result": "suletud ala on tänava 'Sõle tn' kõrval, mitte sellel (32 m telgjoonest, tõenäoliselt kõrvaltee või sissesõit)"
+   },
+   "waze_map": {
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.441912&lon=24.704170"
    },
    "feed": null
   },
