@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T10:08:33+02:00",
+ "generated": "2026-12-02T12:20:29+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -405,7 +405,7 @@
  ],
  "manual": [
   {
-   "id": "manual-schedule-test-1",
+   "id": "manual-schedule-test-2",
    "status": "manual",
    "street": "Kalda tee",
    "start": "2026-11-28T09:00:00+02:00",

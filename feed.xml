@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Source: opinfo.tallinn.ee. Road geometry: Eesti topograafia andmekogu, Maa- ja Ruumiamet (CC BY 4.0) -->
 <incidents>
-  <incident id="manual-schedule-test-1">
+  <incident id="manual-schedule-test-2">
     <type>ROAD_CLOSED</type>
     <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
     <description>Test</description>
