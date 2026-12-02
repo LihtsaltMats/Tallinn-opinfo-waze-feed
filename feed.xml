@@ -1,23 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Source: opinfo.tallinn.ee. Road geometry: Eesti topograafia andmekogu, Maa- ja Ruumiamet (CC BY 4.0) -->
 <incidents>
-  <incident id="manual-schedule-test-2">
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
-    <description>Test</description>
-    <street>Kalda tee</street>
-    <polyline>58.529484 23.001255 58.531115 23.001754 58.531613 23.002028</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-11-28T09:00:00+02:00</starttime>
-    <endtime>2027-02-04T17:00:00+02:00</endtime>
-    <schedule>
-      <monday>09:00-17:00</monday>
-      <tuesday>09:00-17:00</tuesday>
-      <wednesday>09:00-17:00</wednesday>
-      <thursday>09:00-17:00</thursday>
-      <friday>09:00-17:00</friday>
-    </schedule>
-  </incident>
   <incident id="tln-opinfo-344731-1">
     <creationtime>2026-09-24T19:47:06+03:00</creationtime>
     <source>
