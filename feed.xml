@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Source: opinfo.tallinn.ee. Road geometry: Eesti topograafia andmekogu, Maa- ja Ruumiamet (CC BY 4.0) -->
 <incidents>
+  <incident id="tln-opinfo-342567-1">
+    <creationtime>2026-10-27T19:31:20+02:00</creationtime>
+    <source>
+      <reference>opinfo.tallinn.ee</reference>
+      <name>Tallinna operatiivinfo</name>
+      <url>https://opinfo.tallinn.ee/menetlus/141038?objekt_id=342567</url>
+    </source>
+    <type>ROAD_CLOSED</type>
+    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
+    <description>Kaevetöö</description>
+    <street>Rivi</street>
+    <polyline>59.407921 24.725105 59.407894 24.725147 59.407561 24.725661</polyline>
+    <direction>BOTH_DIRECTIONS</direction>
+    <starttime>2026-12-02T08:00:00+02:00</starttime>
+    <endtime>2026-12-11T07:59:00+02:00</endtime>
+  </incident>
   <incident id="tln-opinfo-344731-1">
     <creationtime>2026-09-24T19:47:06+03:00</creationtime>
     <source>
@@ -32,22 +48,6 @@
     <direction>BOTH_DIRECTIONS</direction>
     <starttime>2026-09-22T20:31:00+03:00</starttime>
     <endtime>2026-12-27T17:00:00+02:00</endtime>
-  </incident>
-  <incident id="tln-opinfo-345421-1">
-    <creationtime>2026-10-27T19:31:20+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/141038?objekt_id=345421</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
-    <description>Kaevetöö</description>
-    <street>Rivi</street>
-    <polyline>59.407611 24.725584 59.407475 24.725793 59.407328 24.726019</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-11-02T08:00:00+02:00</starttime>
-    <endtime>2026-12-04T07:59:00+02:00</endtime>
   </incident>
   <incident id="tln-opinfo-345423-1">
     <creationtime>2026-10-27T19:31:20+02:00</creationtime>
