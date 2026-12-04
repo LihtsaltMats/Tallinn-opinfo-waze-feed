@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T16:08:30+02:00",
+ "generated": "2026-12-04T16:38:29+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -132,6 +132,25 @@
    },
    "waze_map": {
     "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.408737&lon=24.686990"
+   },
+   "feed": null
+  },
+  {
+   "id": "tln-opinfo-358125-1",
+   "status": "unmatched",
+   "opinfo": {
+    "street": "Graniidi tn",
+    "address": "Graniidi tn 22",
+    "start": "2026-12-14T09:00:00+02:00",
+    "end": "2026-12-14T19:00:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/146226?objekt_id=358125"
+   },
+   "etak": {
+    "result": "tänavat 'Graniidi tn' ei leitud 40 m raadiuses (lähedal: Tõllu tänav)"
+   },
+   "waze_map": {
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.444148&lon=24.729577"
    },
    "feed": null
   },
@@ -393,6 +412,58 @@
     "street": "Elektroni",
     "start": "2026-12-07T08:30:00+02:00",
     "end": "2026-12-07T16:00:00+02:00"
+   }
+  },
+  {
+   "id": "tln-opinfo-358403-1",
+   "status": "published",
+   "opinfo": {
+    "street": "Kummeli tee",
+    "address": "Kummeli tee 54",
+    "start": "2026-12-07T09:00:00+02:00",
+    "end": "2026-12-08T17:00:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/146277?objekt_id=358403"
+   },
+   "etak": {
+    "result": "sobitatud tänavaga 'Kummeli tee' (40 m)"
+   },
+   "waze_map": {
+    "street": "Kummeli tee",
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.490065&lon=24.865137"
+   },
+   "feed": {
+    "id": "tln-opinfo-358403-1",
+    "type": "ROAD_CLOSED",
+    "street": "Kummeli tee",
+    "start": "2026-12-07T09:00:00+02:00",
+    "end": "2026-12-08T17:00:00+02:00"
+   }
+  },
+  {
+   "id": "tln-opinfo-358120-1",
+   "status": "published",
+   "opinfo": {
+    "street": "Haraka tn",
+    "address": "Haraka tn 16",
+    "start": "2026-12-09T09:00:00+02:00",
+    "end": "2026-12-09T18:00:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/146226?objekt_id=358120"
+   },
+   "etak": {
+    "result": "sobitatud tänavaga 'Haraka tänav' (40 m)"
+   },
+   "waze_map": {
+    "street": "Haraka",
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.409386&lon=24.726476"
+   },
+   "feed": {
+    "id": "tln-opinfo-358120-1",
+    "type": "ROAD_CLOSED",
+    "street": "Haraka",
+    "start": "2026-12-09T09:00:00+02:00",
+    "end": "2026-12-09T18:00:00+02:00"
    }
   },
   {
