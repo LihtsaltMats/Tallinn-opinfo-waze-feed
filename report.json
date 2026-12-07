@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T16:38:39+02:00",
+ "generated": "2026-12-07T22:07:53+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -322,6 +322,32 @@
     "street": "Köie",
     "start": "2026-12-09T08:00:00+02:00",
     "end": "2026-12-09T15:00:00+02:00"
+   }
+  },
+  {
+   "id": "tln-opinfo-359320-1",
+   "status": "published",
+   "opinfo": {
+    "street": "Külmallika tn",
+    "address": "Külmallika tn 20",
+    "start": "2026-12-09T08:30:00+02:00",
+    "end": "2026-12-09T16:00:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/146543?objekt_id=359320"
+   },
+   "etak": {
+    "result": "sobitatud tänavaga 'Külmallika tänav' (40 m)"
+   },
+   "waze_map": {
+    "street": "Külmallika",
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.391204&lon=24.653955"
+   },
+   "feed": {
+    "id": "tln-opinfo-359320-1",
+    "type": "ROAD_CLOSED",
+    "street": "Külmallika",
+    "start": "2026-12-09T08:30:00+02:00",
+    "end": "2026-12-09T16:00:00+02:00"
    }
   },
   {

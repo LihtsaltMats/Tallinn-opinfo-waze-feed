@@ -228,6 +228,22 @@
     <starttime>2026-12-09T08:00:00+02:00</starttime>
     <endtime>2026-12-09T15:00:00+02:00</endtime>
   </incident>
+  <incident id="tln-opinfo-359320-1">
+    <creationtime>2026-12-07T21:46:47+02:00</creationtime>
+    <source>
+      <reference>opinfo.tallinn.ee</reference>
+      <name>Tallinna operatiivinfo</name>
+      <url>https://opinfo.tallinn.ee/menetlus/146543?objekt_id=359320</url>
+    </source>
+    <type>ROAD_CLOSED</type>
+    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
+    <description>Kanalisatsioonitrassi ehitus</description>
+    <street>Külmallika</street>
+    <polyline>59.391206 24.653885 59.391160 24.653969 59.391146 24.653993 59.391077 24.654136 59.390959 24.654395</polyline>
+    <direction>BOTH_DIRECTIONS</direction>
+    <starttime>2026-12-09T08:30:00+02:00</starttime>
+    <endtime>2026-12-09T16:00:00+02:00</endtime>
+  </incident>
   <incident id="tln-opinfo-359510-1">
     <creationtime>2026-11-16T17:01:35+02:00</creationtime>
     <source>
