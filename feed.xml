@@ -196,6 +196,22 @@
       <everyday>09:00-17:00</everyday>
     </schedule>
   </incident>
+  <incident id="tln-opinfo-358483-1">
+    <creationtime>2026-12-07T16:29:41+02:00</creationtime>
+    <source>
+      <reference>opinfo.tallinn.ee</reference>
+      <name>Tallinna operatiivinfo</name>
+      <url>https://opinfo.tallinn.ee/menetlus/146300?objekt_id=358483</url>
+    </source>
+    <type>ROAD_CLOSED</type>
+    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
+    <description>Tööd tõstukilt</description>
+    <street>Ravi</street>
+    <polyline>59.426823 24.750348 59.426824 24.749974 59.426847 24.749764 59.426863 24.749652</polyline>
+    <direction>BOTH_DIRECTIONS</direction>
+    <starttime>2026-12-10T09:30:00+02:00</starttime>
+    <endtime>2026-12-10T12:30:00+02:00</endtime>
+  </incident>
   <incident id="tln-opinfo-359234-1">
     <creationtime>2026-11-27T14:11:36+02:00</creationtime>
     <source>
@@ -211,5 +227,21 @@
     <direction>BOTH_DIRECTIONS</direction>
     <starttime>2026-12-09T08:00:00+02:00</starttime>
     <endtime>2026-12-09T15:00:00+02:00</endtime>
+  </incident>
+  <incident id="tln-opinfo-359510-1">
+    <creationtime>2026-11-16T17:01:35+02:00</creationtime>
+    <source>
+      <reference>opinfo.tallinn.ee</reference>
+      <name>Tallinna operatiivinfo</name>
+      <url>https://opinfo.tallinn.ee/menetlus/140475?objekt_id=359510</url>
+    </source>
+    <type>ROAD_CLOSED</type>
+    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
+    <description>Tõstetöö kraana või tõstukiga</description>
+    <street>Krulli</street>
+    <polyline>59.450541 24.722127 59.450504 24.722031 59.450409 24.721638 59.450351 24.721448 59.450261 24.721258 59.450143 24.720976 59.450065 24.720812</polyline>
+    <direction>BOTH_DIRECTIONS</direction>
+    <starttime>2026-12-08T08:00:00+02:00</starttime>
+    <endtime>2026-12-08T18:00:00+02:00</endtime>
   </incident>
 </incidents>
