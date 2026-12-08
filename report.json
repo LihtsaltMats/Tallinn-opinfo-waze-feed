@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:08:47+02:00",
+ "generated": "2026-12-08T18:08:33+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -266,32 +266,6 @@
    }
   },
   {
-   "id": "tln-opinfo-359510-1",
-   "status": "published",
-   "opinfo": {
-    "street": "Krulli tn",
-    "address": "Krulli tn 10",
-    "start": "2026-12-08T08:00:00+02:00",
-    "end": "2026-12-08T18:00:00+02:00",
-    "full_closure": true,
-    "url": "https://opinfo.tallinn.ee/menetlus/140475?objekt_id=359510"
-   },
-   "etak": {
-    "result": "sobitatud tänavaga 'Krulli tänav' (92 m)"
-   },
-   "waze_map": {
-    "street": "Krulli",
-    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.450328&lon=24.721476"
-   },
-   "feed": {
-    "id": "tln-opinfo-359510-1",
-    "type": "ROAD_CLOSED",
-    "street": "Krulli",
-    "start": "2026-12-08T08:00:00+02:00",
-    "end": "2026-12-08T18:00:00+02:00"
-   }
-  },
-  {
    "id": "tln-opinfo-359234-1",
    "status": "published",
    "opinfo": {
@@ -315,6 +289,32 @@
     "street": "Köie",
     "start": "2026-12-09T08:00:00+02:00",
     "end": "2026-12-09T15:00:00+02:00"
+   }
+  },
+  {
+   "id": "tln-opinfo-359838-1",
+   "status": "published",
+   "opinfo": {
+    "street": "Elektroni tn",
+    "address": "Elektroni tn 7",
+    "start": "2026-12-09T08:00:00+02:00",
+    "end": "2026-12-09T16:00:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/139416?objekt_id=359838"
+   },
+   "etak": {
+    "result": "sobitatud tänavaga 'Elektroni tänav' (40 m)"
+   },
+   "waze_map": {
+    "street": "Elektroni",
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.397970&lon=24.717594"
+   },
+   "feed": {
+    "id": "tln-opinfo-359838-1",
+    "type": "ROAD_CLOSED",
+    "street": "Elektroni",
+    "start": "2026-12-09T08:00:00+02:00",
+    "end": "2026-12-09T16:00:00+02:00"
    }
   },
   {
@@ -393,6 +393,58 @@
     "street": "F. R. Kreutzwaldi",
     "start": "2026-12-09T09:30:00+02:00",
     "end": "2026-12-13T23:00:00+02:00"
+   }
+  },
+  {
+   "id": "tln-opinfo-359835-1",
+   "status": "published",
+   "opinfo": {
+    "street": "Kristiina tn",
+    "address": "Kristiina tn",
+    "start": "2026-12-09T10:30:00+02:00",
+    "end": "2026-12-09T15:00:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/133584?objekt_id=359835"
+   },
+   "etak": {
+    "result": "sobitatud tänavaga 'Kristiina tänav' (40 m)"
+   },
+   "waze_map": {
+    "street": "Kristiina",
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.425867&lon=24.739274"
+   },
+   "feed": {
+    "id": "tln-opinfo-359835-1",
+    "type": "ROAD_CLOSED",
+    "street": "Kristiina",
+    "start": "2026-12-09T10:30:00+02:00",
+    "end": "2026-12-09T15:00:00+02:00"
+   }
+  },
+  {
+   "id": "tln-opinfo-359836-1",
+   "status": "published",
+   "opinfo": {
+    "street": "Virmalise tn",
+    "address": "Virmalise tn 3",
+    "start": "2026-12-09T10:30:00+02:00",
+    "end": "2026-12-09T15:00:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/133584?objekt_id=359836"
+   },
+   "etak": {
+    "result": "sobitatud tänavaga 'Virmalise tänav' (94 m)"
+   },
+   "waze_map": {
+    "street": "Virmalise",
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.425860&lon=24.739365"
+   },
+   "feed": {
+    "id": "tln-opinfo-359836-1",
+    "type": "ROAD_CLOSED",
+    "street": "Virmalise",
+    "start": "2026-12-09T10:30:00+02:00",
+    "end": "2026-12-09T15:00:00+02:00"
    }
   },
   {
