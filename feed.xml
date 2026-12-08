@@ -225,6 +225,22 @@
     <starttime>2026-12-09T08:30:00+02:00</starttime>
     <endtime>2026-12-09T16:00:00+02:00</endtime>
   </incident>
+  <incident id="tln-opinfo-359767-1">
+    <creationtime>2026-12-08T19:57:55+02:00</creationtime>
+    <source>
+      <reference>opinfo.tallinn.ee</reference>
+      <name>Tallinna operatiivinfo</name>
+      <url>https://opinfo.tallinn.ee/menetlus/145885?objekt_id=359767</url>
+    </source>
+    <type>ROAD_CLOSED</type>
+    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
+    <description>Teetööd</description>
+    <street>Müürivahe</street>
+    <polyline>59.435219 24.746643 59.435262 24.746840 59.435395 24.747288 59.435555 24.747770 59.435581 24.747854 59.435731 24.748395</polyline>
+    <direction>BOTH_DIRECTIONS</direction>
+    <starttime>2026-12-13T09:00:00+02:00</starttime>
+    <endtime>2026-12-13T15:00:00+02:00</endtime>
+  </incident>
   <incident id="tln-opinfo-359835-1">
     <creationtime>2026-10-07T08:52:41+03:00</creationtime>
     <source>

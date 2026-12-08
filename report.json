@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T18:08:33+02:00",
+ "generated": "2026-12-08T20:07:56+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -471,6 +471,32 @@
     "street": "Ravi",
     "start": "2026-12-10T09:30:00+02:00",
     "end": "2026-12-10T12:30:00+02:00"
+   }
+  },
+  {
+   "id": "tln-opinfo-359767-1",
+   "status": "published",
+   "opinfo": {
+    "street": "Müürivahe tn",
+    "address": "Müürivahe tn",
+    "start": "2026-12-13T09:00:00+02:00",
+    "end": "2026-12-13T15:00:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/145885?objekt_id=359767"
+   },
+   "etak": {
+    "result": "sobitatud tänavaga 'Müürivahe tänav' (115 m)"
+   },
+   "waze_map": {
+    "street": "Müürivahe",
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.435471&lon=24.747523"
+   },
+   "feed": {
+    "id": "tln-opinfo-359767-1",
+    "type": "ROAD_CLOSED",
+    "street": "Müürivahe",
+    "start": "2026-12-13T09:00:00+02:00",
+    "end": "2026-12-13T15:00:00+02:00"
    }
   },
   {
