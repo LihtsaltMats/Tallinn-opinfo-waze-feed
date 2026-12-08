@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T14:38:37+02:00",
+ "generated": "2026-12-08T17:08:47+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -263,32 +263,6 @@
     "street": "Rivi",
     "start": "2026-12-02T08:00:00+02:00",
     "end": "2026-12-11T07:59:00+02:00"
-   }
-  },
-  {
-   "id": "tln-opinfo-358403-1",
-   "status": "published",
-   "opinfo": {
-    "street": "Kummeli tee",
-    "address": "Kummeli tee 54",
-    "start": "2026-12-07T09:00:00+02:00",
-    "end": "2026-12-08T17:00:00+02:00",
-    "full_closure": true,
-    "url": "https://opinfo.tallinn.ee/menetlus/146277?objekt_id=358403"
-   },
-   "etak": {
-    "result": "sobitatud tänavaga 'Kummeli tee' (40 m)"
-   },
-   "waze_map": {
-    "street": "Kummeli tee",
-    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.490065&lon=24.865137"
-   },
-   "feed": {
-    "id": "tln-opinfo-358403-1",
-    "type": "ROAD_CLOSED",
-    "street": "Kummeli tee",
-    "start": "2026-12-07T09:00:00+02:00",
-    "end": "2026-12-08T17:00:00+02:00"
    }
   },
   {

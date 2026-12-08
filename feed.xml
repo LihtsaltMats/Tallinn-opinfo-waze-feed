@@ -177,25 +177,6 @@
     <starttime>2026-12-09T09:00:00+02:00</starttime>
     <endtime>2026-12-09T18:00:00+02:00</endtime>
   </incident>
-  <incident id="tln-opinfo-358403-1">
-    <creationtime>2026-12-04T16:11:46+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/146277?objekt_id=358403</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
-    <description>Elektrikaabli paigaldamine</description>
-    <street>Kummeli tee</street>
-    <polyline>59.489893 24.865246 59.489936 24.865222 59.490184 24.865082 59.490238 24.865050</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-07T09:00:00+02:00</starttime>
-    <endtime>2026-12-08T17:00:00+02:00</endtime>
-    <schedule>
-      <everyday>09:00-17:00</everyday>
-    </schedule>
-  </incident>
   <incident id="tln-opinfo-358483-1">
     <creationtime>2026-12-07T16:29:41+02:00</creationtime>
     <source>
