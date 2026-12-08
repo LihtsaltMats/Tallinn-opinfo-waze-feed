@@ -1,22 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Source: opinfo.tallinn.ee. Road geometry: Eesti topograafia andmekogu, Maa- ja Ruumiamet (CC BY 4.0) -->
 <incidents>
-  <incident id="tln-opinfo-302902-1">
-    <creationtime>2026-12-03T20:17:15+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/124850?objekt_id=302902</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
-    <description>Ehitustööd</description>
-    <street>E. Bornhöhe tee</street>
-    <polyline>59.474492 24.842225 59.474282 24.842157 59.474209 24.842131 59.474152 24.842097 59.473676 24.841761 59.473269 24.841475 59.471476 24.840207 59.470698 24.839697 59.470344 24.839457 59.470248 24.839392 59.469897 24.839160 59.469778 24.839105 59.469722 24.839094 59.469658 24.839092 59.469609 24.839103 59.469479 24.839137</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2025-09-10T09:00:00+03:00</starttime>
-    <endtime>2026-12-08T23:30:00+02:00</endtime>
-  </incident>
   <incident id="tln-opinfo-342567-1">
     <creationtime>2026-10-27T19:31:20+02:00</creationtime>
     <source>

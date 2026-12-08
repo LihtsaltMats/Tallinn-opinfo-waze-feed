@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T20:07:56+02:00",
+ "generated": "2026-12-09T00:08:03+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -134,32 +134,6 @@
     "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.444148&lon=24.729577"
    },
    "feed": null
-  },
-  {
-   "id": "tln-opinfo-302902-1",
-   "status": "published",
-   "opinfo": {
-    "street": "Eduard Bornhöhe tee",
-    "address": "Eduard Bornhöhe tee",
-    "start": "2025-09-10T09:00:00+03:00",
-    "end": "2026-12-08T23:30:00+02:00",
-    "full_closure": true,
-    "url": "https://opinfo.tallinn.ee/menetlus/124850?objekt_id=302902"
-   },
-   "etak": {
-    "result": "sobitatud tänavaga 'Eduard Bornhöhe tee' (588 m)"
-   },
-   "waze_map": {
-    "street": "E. Bornhöhe tee",
-    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.471954&lon=24.840570"
-   },
-   "feed": {
-    "id": "tln-opinfo-302902-1",
-    "type": "ROAD_CLOSED",
-    "street": "E. Bornhöhe tee",
-    "start": "2025-09-10T09:00:00+03:00",
-    "end": "2026-12-08T23:30:00+02:00"
-   }
   },
   {
    "id": "tln-opinfo-344731-1",
