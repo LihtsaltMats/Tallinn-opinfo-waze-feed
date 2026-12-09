@@ -113,8 +113,8 @@
     <starttime>2026-12-16T18:01:00+02:00</starttime>
     <endtime>2026-12-18T18:00:00+02:00</endtime>
   </incident>
-  <incident id="tln-opinfo-356438-1">
-    <creationtime>2026-12-01T16:59:12+02:00</creationtime>
+  <incident id="tln-opinfo-356438-1-r2">
+    <creationtime>2026-12-09T14:09:38+02:00</creationtime>
     <source>
       <reference>opinfo.tallinn.ee</reference>
       <name>Tallinna operatiivinfo</name>
@@ -126,8 +126,8 @@
     <street>F. R. Kreutzwaldi</street>
     <polyline>59.435056 24.768918 59.434806 24.768803 59.434474 24.768642 59.434372 24.768595</polyline>
     <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-09T09:30:00+02:00</starttime>
-    <endtime>2026-12-13T23:00:00+02:00</endtime>
+    <starttime>2026-12-09T19:00:00+02:00</starttime>
+    <endtime>2026-12-14T23:00:00+02:00</endtime>
   </incident>
   <incident id="tln-opinfo-356904-1">
     <creationtime>2026-11-17T10:46:46+02:00</creationtime>
