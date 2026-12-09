@@ -177,22 +177,6 @@
     <starttime>2026-12-10T09:30:00+02:00</starttime>
     <endtime>2026-12-10T12:30:00+02:00</endtime>
   </incident>
-  <incident id="tln-opinfo-359320-1">
-    <creationtime>2026-12-07T21:46:47+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/146543?objekt_id=359320</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
-    <description>Kanalisatsioonitrassi ehitus</description>
-    <street>Külmallika</street>
-    <polyline>59.391206 24.653885 59.391160 24.653969 59.391146 24.653993 59.391077 24.654136 59.390959 24.654395</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-09T08:30:00+02:00</starttime>
-    <endtime>2026-12-09T16:00:00+02:00</endtime>
-  </incident>
   <incident id="tln-opinfo-359767-1">
     <creationtime>2026-12-08T19:57:55+02:00</creationtime>
     <source>
@@ -208,21 +192,5 @@
     <direction>BOTH_DIRECTIONS</direction>
     <starttime>2026-12-13T09:00:00+02:00</starttime>
     <endtime>2026-12-13T15:00:00+02:00</endtime>
-  </incident>
-  <incident id="tln-opinfo-359838-1">
-    <creationtime>2026-12-08T17:55:12+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/139416?objekt_id=359838</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
-    <description>Elektrikaabli paigaldamine</description>
-    <street>Elektroni</street>
-    <polyline>59.398028 24.717928 59.398012 24.717870 59.397985 24.717740 59.397965 24.717566 59.397946 24.717331 59.397941 24.717251</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-09T08:00:00+02:00</starttime>
-    <endtime>2026-12-09T16:00:00+02:00</endtime>
   </incident>
 </incidents>
