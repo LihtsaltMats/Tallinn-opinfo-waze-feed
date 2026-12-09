@@ -145,22 +145,6 @@
     <starttime>2026-11-22T17:00:00+02:00</starttime>
     <endtime>2027-04-30T17:00:00+03:00</endtime>
   </incident>
-  <incident id="tln-opinfo-358120-1">
-    <creationtime>2026-12-04T16:15:32+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/146226?objekt_id=358120</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
-    <description>Ehitustööd</description>
-    <street>Haraka</street>
-    <polyline>59.409527 24.726696 59.409255 24.726259 59.409249 24.726251</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-09T09:00:00+02:00</starttime>
-    <endtime>2026-12-09T18:00:00+02:00</endtime>
-  </incident>
   <incident id="tln-opinfo-358483-1">
     <creationtime>2026-12-07T16:29:41+02:00</creationtime>
     <source>
