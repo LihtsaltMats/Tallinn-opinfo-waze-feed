@@ -177,22 +177,6 @@
     <starttime>2026-12-10T09:30:00+02:00</starttime>
     <endtime>2026-12-10T12:30:00+02:00</endtime>
   </incident>
-  <incident id="tln-opinfo-359234-1">
-    <creationtime>2026-11-27T14:11:36+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/142976?objekt_id=359234</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
-    <description>Ehitustööd</description>
-    <street>Köie</street>
-    <polyline>59.447661 24.738996 59.447431 24.739452 59.447408 24.739497</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-09T08:00:00+02:00</starttime>
-    <endtime>2026-12-09T15:00:00+02:00</endtime>
-  </incident>
   <incident id="tln-opinfo-359320-1">
     <creationtime>2026-12-07T21:46:47+02:00</creationtime>
     <source>
@@ -224,38 +208,6 @@
     <direction>BOTH_DIRECTIONS</direction>
     <starttime>2026-12-13T09:00:00+02:00</starttime>
     <endtime>2026-12-13T15:00:00+02:00</endtime>
-  </incident>
-  <incident id="tln-opinfo-359835-1">
-    <creationtime>2026-10-07T08:52:41+03:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/133584?objekt_id=359835</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
-    <description>Ehitustööd</description>
-    <street>Kristiina</street>
-    <polyline>59.425800 24.738715 59.425901 24.739391</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-09T10:30:00+02:00</starttime>
-    <endtime>2026-12-09T15:00:00+02:00</endtime>
-  </incident>
-  <incident id="tln-opinfo-359836-1">
-    <creationtime>2026-10-07T08:52:41+03:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/133584?objekt_id=359836</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
-    <description>Ehitustööd</description>
-    <street>Virmalise</street>
-    <polyline>59.425492 24.739309 59.425507 24.739310 59.425670 24.739316 59.425789 24.739345 59.425901 24.739392 59.425965 24.739418 59.426049 24.739410 59.426181 24.739350 59.426318 24.739268</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-09T10:30:00+02:00</starttime>
-    <endtime>2026-12-09T15:00:00+02:00</endtime>
   </incident>
   <incident id="tln-opinfo-359838-1">
     <creationtime>2026-12-08T17:55:12+02:00</creationtime>

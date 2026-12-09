@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T14:38:54+02:00",
+ "generated": "2026-12-09T15:08:32+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -240,32 +240,6 @@
    }
   },
   {
-   "id": "tln-opinfo-359234-1",
-   "status": "published",
-   "opinfo": {
-    "street": "Köie tn",
-    "address": "Köie tn 4",
-    "start": "2026-12-09T08:00:00+02:00",
-    "end": "2026-12-09T15:00:00+02:00",
-    "full_closure": true,
-    "url": "https://opinfo.tallinn.ee/menetlus/142976?objekt_id=359234"
-   },
-   "etak": {
-    "result": "sobitatud tänavaga 'Köie tänav' (40 m)"
-   },
-   "waze_map": {
-    "street": "Köie",
-    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.447540&lon=24.739264"
-   },
-   "feed": {
-    "id": "tln-opinfo-359234-1",
-    "type": "ROAD_CLOSED",
-    "street": "Köie",
-    "start": "2026-12-09T08:00:00+02:00",
-    "end": "2026-12-09T15:00:00+02:00"
-   }
-  },
-  {
    "id": "tln-opinfo-359838-1",
    "status": "published",
    "opinfo": {
@@ -341,58 +315,6 @@
     "street": "Haraka",
     "start": "2026-12-09T09:00:00+02:00",
     "end": "2026-12-09T18:00:00+02:00"
-   }
-  },
-  {
-   "id": "tln-opinfo-359835-1",
-   "status": "published",
-   "opinfo": {
-    "street": "Kristiina tn",
-    "address": "Kristiina tn",
-    "start": "2026-12-09T10:30:00+02:00",
-    "end": "2026-12-09T15:00:00+02:00",
-    "full_closure": true,
-    "url": "https://opinfo.tallinn.ee/menetlus/133584?objekt_id=359835"
-   },
-   "etak": {
-    "result": "sobitatud tänavaga 'Kristiina tänav' (40 m)"
-   },
-   "waze_map": {
-    "street": "Kristiina",
-    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.425867&lon=24.739274"
-   },
-   "feed": {
-    "id": "tln-opinfo-359835-1",
-    "type": "ROAD_CLOSED",
-    "street": "Kristiina",
-    "start": "2026-12-09T10:30:00+02:00",
-    "end": "2026-12-09T15:00:00+02:00"
-   }
-  },
-  {
-   "id": "tln-opinfo-359836-1",
-   "status": "published",
-   "opinfo": {
-    "street": "Virmalise tn",
-    "address": "Virmalise tn 3",
-    "start": "2026-12-09T10:30:00+02:00",
-    "end": "2026-12-09T15:00:00+02:00",
-    "full_closure": true,
-    "url": "https://opinfo.tallinn.ee/menetlus/133584?objekt_id=359836"
-   },
-   "etak": {
-    "result": "sobitatud tänavaga 'Virmalise tänav' (94 m)"
-   },
-   "waze_map": {
-    "street": "Virmalise",
-    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.425860&lon=24.739365"
-   },
-   "feed": {
-    "id": "tln-opinfo-359836-1",
-    "type": "ROAD_CLOSED",
-    "street": "Virmalise",
-    "start": "2026-12-09T10:30:00+02:00",
-    "end": "2026-12-09T15:00:00+02:00"
    }
   },
   {
