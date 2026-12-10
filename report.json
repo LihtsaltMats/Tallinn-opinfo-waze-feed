@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T18:08:48+02:00",
+ "generated": "2026-12-10T12:38:31+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -244,32 +244,6 @@
     "street": "F. R. Kreutzwaldi",
     "start": "2026-12-09T19:00:00+02:00",
     "end": "2026-12-14T23:00:00+02:00"
-   }
-  },
-  {
-   "id": "tln-opinfo-358483-1",
-   "status": "published",
-   "opinfo": {
-    "street": "Ravi tn",
-    "address": "Ravi tn",
-    "start": "2026-12-10T09:30:00+02:00",
-    "end": "2026-12-10T12:30:00+02:00",
-    "full_closure": true,
-    "url": "https://opinfo.tallinn.ee/menetlus/146300?objekt_id=358483"
-   },
-   "etak": {
-    "result": "sobitatud tänavaga 'Ravi tänav' (40 m)"
-   },
-   "waze_map": {
-    "street": "Ravi",
-    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.426847&lon=24.750008"
-   },
-   "feed": {
-    "id": "tln-opinfo-358483-1",
-    "type": "ROAD_CLOSED",
-    "street": "Ravi",
-    "start": "2026-12-10T09:30:00+02:00",
-    "end": "2026-12-10T12:30:00+02:00"
    }
   },
   {

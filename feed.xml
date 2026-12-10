@@ -145,22 +145,6 @@
     <starttime>2026-11-22T17:00:00+02:00</starttime>
     <endtime>2027-04-30T17:00:00+03:00</endtime>
   </incident>
-  <incident id="tln-opinfo-358483-1">
-    <creationtime>2026-12-07T16:29:41+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/146300?objekt_id=358483</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
-    <description>Tööd tõstukilt</description>
-    <street>Ravi</street>
-    <polyline>59.426823 24.750348 59.426824 24.749974 59.426847 24.749764 59.426863 24.749652</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-10T09:30:00+02:00</starttime>
-    <endtime>2026-12-10T12:30:00+02:00</endtime>
-  </incident>
   <incident id="tln-opinfo-359767-1">
     <creationtime>2026-12-08T19:57:55+02:00</creationtime>
     <source>
