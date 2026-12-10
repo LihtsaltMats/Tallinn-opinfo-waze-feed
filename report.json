@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T13:08:46+02:00",
+ "generated": "2026-12-10T15:08:39+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -244,6 +244,32 @@
     "street": "F. R. Kreutzwaldi",
     "start": "2026-12-09T19:00:00+02:00",
     "end": "2026-12-14T23:00:00+02:00"
+   }
+  },
+  {
+   "id": "tln-opinfo-359670-1",
+   "status": "published",
+   "opinfo": {
+    "street": "Raua tn",
+    "address": "Raua tn 20",
+    "start": "2026-12-11T09:00:00+02:00",
+    "end": "2026-12-11T15:30:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/146610?objekt_id=359670"
+   },
+   "etak": {
+    "result": "sobitatud tänavaga 'Raua tänav' (40 m)"
+   },
+   "waze_map": {
+    "street": "Raua",
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.436954&lon=24.770731"
+   },
+   "feed": {
+    "id": "tln-opinfo-359670-1",
+    "type": "ROAD_CLOSED",
+    "street": "Raua",
+    "start": "2026-12-11T09:00:00+02:00",
+    "end": "2026-12-11T15:30:00+02:00"
    }
   },
   {
