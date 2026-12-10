@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T12:38:31+02:00",
+ "generated": "2026-12-10T13:08:46+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -60,25 +60,6 @@
    "feed": null
   },
   {
-   "id": "tln-opinfo-359777-1",
-   "status": "unmatched",
-   "opinfo": {
-    "street": "Kesk-Luha tn",
-    "address": "Kesk-Luha tn",
-    "start": "2026-12-09T09:00:00+02:00",
-    "end": "2026-12-11T17:00:00+02:00",
-    "full_closure": true,
-    "url": "https://opinfo.tallinn.ee/menetlus/142738?objekt_id=359777"
-   },
-   "etak": {
-    "result": "tänavat 'Kesk-Luha tn' ei leitud 40 m raadiuses (lähedal: Kesklinn - Tee 4, Luha tänav, Planeedi tänav)"
-   },
-   "waze_map": {
-    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.423862&lon=24.740216"
-   },
-   "feed": null
-  },
-  {
    "id": "tln-opinfo-355623-1",
    "status": "unmatched",
    "opinfo": {
@@ -94,6 +75,25 @@
    },
    "waze_map": {
     "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.408737&lon=24.686990"
+   },
+   "feed": null
+  },
+  {
+   "id": "tln-opinfo-359777-1",
+   "status": "unmatched",
+   "opinfo": {
+    "street": "Kesk-Luha tn",
+    "address": "Kesk-Luha tn",
+    "start": "2026-12-10T09:00:00+02:00",
+    "end": "2026-12-18T17:00:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/142738?objekt_id=359777"
+   },
+   "etak": {
+    "result": "tänavat 'Kesk-Luha tn' ei leitud 40 m raadiuses (lähedal: Kesklinn - Tee 4, Luha tänav, Planeedi tänav)"
+   },
+   "waze_map": {
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.423862&lon=24.740216"
    },
    "feed": null
   },
