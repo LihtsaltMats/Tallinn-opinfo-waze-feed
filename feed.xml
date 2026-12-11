@@ -129,22 +129,6 @@
     <starttime>2026-11-22T17:00:00+02:00</starttime>
     <endtime>2027-04-30T17:00:00+03:00</endtime>
   </incident>
-  <incident id="tln-opinfo-359670-1">
-    <creationtime>2026-12-10T14:40:58+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/146610?objekt_id=359670</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
-    <description>Tee ehitamine</description>
-    <street>Raua</street>
-    <polyline>59.436893 24.770400 59.437038 24.771044</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-11T09:00:00+02:00</starttime>
-    <endtime>2026-12-11T15:30:00+02:00</endtime>
-  </incident>
   <incident id="tln-opinfo-359767-1">
     <creationtime>2026-12-08T19:57:55+02:00</creationtime>
     <source>
