@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T15:38:30+02:00",
+ "generated": "2026-12-11T17:08:31+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -56,6 +56,25 @@
    },
    "waze_map": {
     "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.461581&lon=24.705581"
+   },
+   "feed": null
+  },
+  {
+   "id": "tln-opinfo-359150-1",
+   "status": "unmatched",
+   "opinfo": {
+    "street": "Sääse tn",
+    "address": "Sääse tn 5",
+    "start": "2026-12-07T12:00:00+02:00",
+    "end": "2026-12-14T17:00:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/146479?objekt_id=359150"
+   },
+   "etak": {
+    "result": "tänavat 'Sääse tn' ei leitud 40 m raadiuses (lähedal: Sääse - Tee 11, Sääse - Tee 9)"
+   },
+   "waze_map": {
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.410047&lon=24.690061"
    },
    "feed": null
   },
