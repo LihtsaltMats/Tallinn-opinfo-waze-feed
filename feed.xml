@@ -161,20 +161,4 @@
     <starttime>2026-12-13T09:00:00+02:00</starttime>
     <endtime>2026-12-13T15:00:00+02:00</endtime>
   </incident>
-  <incident id="tln-opinfo-360052-1">
-    <creationtime>2026-12-10T18:36:51+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/146761?objekt_id=360052</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
-    <description>Tõstetöö kraana või tõstukiga</description>
-    <street>Voorimehe</street>
-    <polyline>59.437650 24.743656 59.437611 24.743776 59.437582 24.743883 59.437545 24.743971 59.437420 24.744189</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-11T06:30:00+02:00</starttime>
-    <endtime>2026-12-11T12:00:00+02:00</endtime>
-  </incident>
 </incidents>
