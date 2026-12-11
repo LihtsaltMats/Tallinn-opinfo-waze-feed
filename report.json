@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T20:07:56+02:00",
+ "generated": "2026-12-11T08:08:38+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -173,32 +173,6 @@
     "street": "Lennuki",
     "start": "2026-11-22T17:00:00+02:00",
     "end": "2027-04-30T17:00:00+03:00"
-   }
-  },
-  {
-   "id": "tln-opinfo-342567-1",
-   "status": "published",
-   "opinfo": {
-    "street": "Rivi tn",
-    "address": "Rivi tn 3",
-    "start": "2026-12-02T08:00:00+02:00",
-    "end": "2026-12-11T07:59:00+02:00",
-    "full_closure": true,
-    "url": "https://opinfo.tallinn.ee/menetlus/141038?objekt_id=342567"
-   },
-   "etak": {
-    "result": "sobitatud tänavaga 'Rivi tänav' (51 m)"
-   },
-   "waze_map": {
-    "street": "Rivi",
-    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.407749&lon=24.725380"
-   },
-   "feed": {
-    "id": "tln-opinfo-342567-1",
-    "type": "ROAD_CLOSED",
-    "street": "Rivi",
-    "start": "2026-12-02T08:00:00+02:00",
-    "end": "2026-12-11T07:59:00+02:00"
    }
   },
   {
