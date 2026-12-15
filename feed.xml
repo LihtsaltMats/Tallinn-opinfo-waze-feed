@@ -148,4 +148,36 @@
     <starttime>2026-12-15T08:31:00+02:00</starttime>
     <endtime>2026-12-16T16:00:00+02:00</endtime>
   </incident>
+  <incident id="tln-opinfo-360524-1">
+    <creationtime>2026-10-07T08:52:41+03:00</creationtime>
+    <source>
+      <reference>opinfo.tallinn.ee</reference>
+      <name>Tallinna operatiivinfo</name>
+      <url>https://opinfo.tallinn.ee/menetlus/133584?objekt_id=360524</url>
+    </source>
+    <type>ROAD_CLOSED</type>
+    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
+    <description>Ehitustööd</description>
+    <street>Kristiina</street>
+    <polyline>59.425800 24.738715 59.425901 24.739391</polyline>
+    <direction>BOTH_DIRECTIONS</direction>
+    <starttime>2026-12-15T11:00:00+02:00</starttime>
+    <endtime>2026-12-15T13:30:00+02:00</endtime>
+  </incident>
+  <incident id="tln-opinfo-360525-1">
+    <creationtime>2026-10-07T08:52:41+03:00</creationtime>
+    <source>
+      <reference>opinfo.tallinn.ee</reference>
+      <name>Tallinna operatiivinfo</name>
+      <url>https://opinfo.tallinn.ee/menetlus/133584?objekt_id=360525</url>
+    </source>
+    <type>ROAD_CLOSED</type>
+    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
+    <description>Ehitustööd</description>
+    <street>Virmalise</street>
+    <polyline>59.425492 24.739309 59.425507 24.739310 59.425670 24.739316 59.425789 24.739345 59.425901 24.739392 59.425965 24.739418 59.426049 24.739410 59.426181 24.739350 59.426399 24.739219</polyline>
+    <direction>BOTH_DIRECTIONS</direction>
+    <starttime>2026-12-15T11:00:00+02:00</starttime>
+    <endtime>2026-12-15T13:30:00+02:00</endtime>
+  </incident>
 </incidents>
