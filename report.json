@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:08:39+02:00",
+ "generated": "2026-12-16T18:08:40+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -154,32 +154,6 @@
     "street": "Lennuki",
     "start": "2026-11-22T17:00:00+02:00",
     "end": "2027-04-30T17:00:00+03:00"
-   }
-  },
-  {
-   "id": "tln-opinfo-356124-1",
-   "status": "published",
-   "opinfo": {
-    "street": "Masti tn",
-    "address": "Masti tn",
-    "start": "2026-12-14T08:01:00+02:00",
-    "end": "2026-12-16T18:00:00+02:00",
-    "full_closure": true,
-    "url": "https://opinfo.tallinn.ee/menetlus/145588?objekt_id=356124"
-   },
-   "etak": {
-    "result": "sobitatud tänavaga 'Masti tänav' (44 m)"
-   },
-   "waze_map": {
-    "street": "Masti",
-    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.464449&lon=24.826284"
-   },
-   "feed": {
-    "id": "tln-opinfo-356124-1",
-    "type": "ROAD_CLOSED",
-    "street": "Masti",
-    "start": "2026-12-14T08:01:00+02:00",
-    "end": "2026-12-16T18:00:00+02:00"
    }
   },
   {
