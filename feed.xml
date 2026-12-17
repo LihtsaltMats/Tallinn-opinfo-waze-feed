@@ -97,25 +97,6 @@
     <starttime>2026-11-22T17:00:00+02:00</starttime>
     <endtime>2027-04-30T17:00:00+03:00</endtime>
   </incident>
-  <incident id="tln-opinfo-360047-1">
-    <creationtime>2026-12-14T21:32:02+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/146760?objekt_id=360047</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
-    <description>Elektrikaabli paigaldamine</description>
-    <street>Rohu</street>
-    <polyline>59.437405 24.723370 59.437405 24.723369 59.437455 24.723286 59.437666 24.722887</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-16T09:00:00+02:00</starttime>
-    <endtime>2026-12-17T15:00:00+02:00</endtime>
-    <schedule>
-      <everyday>09:00-15:00</everyday>
-    </schedule>
-  </incident>
   <incident id="tln-opinfo-360694-1">
     <creationtime>2026-12-16T19:34:33+02:00</creationtime>
     <source>
