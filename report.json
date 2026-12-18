@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T16:38:39+02:00",
+ "generated": "2026-12-18T17:08:43+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -37,44 +37,6 @@
    },
    "waze_map": {
     "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.405493&lon=24.663146"
-   },
-   "feed": null
-  },
-  {
-   "id": "tln-opinfo-359777-1",
-   "status": "unmatched",
-   "opinfo": {
-    "street": "Virmalise tn",
-    "address": "Virmalise tn 7",
-    "start": "2026-12-10T09:00:00+02:00",
-    "end": "2026-12-18T17:00:00+02:00",
-    "full_closure": true,
-    "url": "https://opinfo.tallinn.ee/menetlus/142738?objekt_id=359777"
-   },
-   "etak": {
-    "result": "tänavat 'Virmalise tn' ei leitud 40 m raadiuses (lähedal: Kesklinn - Tee 4, Luha tänav, Planeedi tänav)"
-   },
-   "waze_map": {
-    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.423871&lon=24.740218"
-   },
-   "feed": null
-  },
-  {
-   "id": "tln-opinfo-360374-1",
-   "status": "unmatched",
-   "opinfo": {
-    "street": "Akadeemia tee",
-    "address": "Akadeemia tee",
-    "start": "2026-12-15T08:30:00+02:00",
-    "end": "2026-12-18T17:00:00+02:00",
-    "full_closure": true,
-    "url": "https://opinfo.tallinn.ee/menetlus/146887?objekt_id=360374"
-   },
-   "etak": {
-    "result": "suletud ala on tänava 'Akadeemia tee' kõrval, mitte sellel (16 m telgjoonest, tõenäoliselt kõrvaltee või sissesõit)"
-   },
-   "waze_map": {
-    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.397838&lon=24.670651"
    },
    "feed": null
   },
