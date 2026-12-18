@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T18:08:51+02:00",
+ "generated": "2026-12-18T14:08:32+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -44,18 +44,18 @@
    "id": "tln-opinfo-359777-1",
    "status": "unmatched",
    "opinfo": {
-    "street": "Kesk-Luha tn",
-    "address": "Kesk-Luha tn",
+    "street": "Virmalise tn",
+    "address": "Virmalise tn 7",
     "start": "2026-12-10T09:00:00+02:00",
     "end": "2026-12-18T17:00:00+02:00",
     "full_closure": true,
     "url": "https://opinfo.tallinn.ee/menetlus/142738?objekt_id=359777"
    },
    "etak": {
-    "result": "tänavat 'Kesk-Luha tn' ei leitud 40 m raadiuses (lähedal: Kesklinn - Tee 4, Luha tänav, Planeedi tänav)"
+    "result": "tänavat 'Virmalise tn' ei leitud 40 m raadiuses (lähedal: Kesklinn - Tee 4, Luha tänav, Planeedi tänav)"
    },
    "waze_map": {
-    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.423862&lon=24.740216"
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.423871&lon=24.740218"
    },
    "feed": null
   },
@@ -173,58 +173,6 @@
     "street": "Lennuki",
     "start": "2026-11-22T17:00:00+02:00",
     "end": "2027-04-30T17:00:00+03:00"
-   }
-  },
-  {
-   "id": "tln-opinfo-356128-1",
-   "status": "published",
-   "opinfo": {
-    "street": "Masti tn",
-    "address": "Masti tn",
-    "start": "2026-12-16T18:01:00+02:00",
-    "end": "2026-12-18T18:00:00+02:00",
-    "full_closure": true,
-    "url": "https://opinfo.tallinn.ee/menetlus/145588?objekt_id=356128"
-   },
-   "etak": {
-    "result": "sobitatud tänavaga 'Masti tänav' (64 m)"
-   },
-   "waze_map": {
-    "street": "Masti",
-    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.464419&lon=24.826235"
-   },
-   "feed": {
-    "id": "tln-opinfo-356128-1",
-    "type": "ROAD_CLOSED",
-    "street": "Masti",
-    "start": "2026-12-16T18:01:00+02:00",
-    "end": "2026-12-18T18:00:00+02:00"
-   }
-  },
-  {
-   "id": "tln-opinfo-356129-1",
-   "status": "published",
-   "opinfo": {
-    "street": "Purje tn",
-    "address": "Purje tn",
-    "start": "2026-12-16T18:01:00+02:00",
-    "end": "2026-12-18T18:00:00+02:00",
-    "full_closure": true,
-    "url": "https://opinfo.tallinn.ee/menetlus/145588?objekt_id=356129"
-   },
-   "etak": {
-    "result": "sobitatud tänavaga 'Purje tänav' (40 m)"
-   },
-   "waze_map": {
-    "street": "Purje",
-    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.464724&lon=24.826482"
-   },
-   "feed": {
-    "id": "tln-opinfo-356129-1",
-    "type": "ROAD_CLOSED",
-    "street": "Purje",
-    "start": "2026-12-16T18:01:00+02:00",
-    "end": "2026-12-18T18:00:00+02:00"
    }
   },
   {
