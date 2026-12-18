@@ -65,23 +65,4 @@
     <starttime>2026-11-22T17:00:00+02:00</starttime>
     <endtime>2027-04-30T17:00:00+03:00</endtime>
   </incident>
-  <incident id="tln-opinfo-360694-1">
-    <creationtime>2026-12-16T19:34:33+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/146970?objekt_id=360694</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
-    <description>Ehitustööd</description>
-    <street>A. Adamsoni</street>
-    <polyline>59.433151 24.731573 59.433133 24.731417 59.433081 24.730981 59.433070 24.730887</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-17T09:00:00+02:00</starttime>
-    <endtime>2026-12-18T16:30:00+02:00</endtime>
-    <schedule>
-      <everyday>09:00-16:30</everyday>
-    </schedule>
-  </incident>
 </incidents>
