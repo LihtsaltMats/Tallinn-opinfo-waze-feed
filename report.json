@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T21:07:58+02:00",
+ "generated": "2026-12-21T12:38:36+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -20,58 +20,6 @@
     "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.403176&lon=24.628561"
    },
    "feed": null
-  },
-  {
-   "id": "tln-opinfo-344731-1",
-   "status": "published",
-   "opinfo": {
-    "street": "Apteegi tn",
-    "address": "Apteegi tn",
-    "start": "2026-09-22T20:31:00+03:00",
-    "end": "2026-12-27T17:00:00+02:00",
-    "full_closure": true,
-    "url": "https://opinfo.tallinn.ee/menetlus/138939?objekt_id=344731"
-   },
-   "etak": {
-    "result": "sobitatud tänavaga 'Apteegi tänav' (72 m)"
-   },
-   "waze_map": {
-    "street": "Apteegi",
-    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.437666&lon=24.746629"
-   },
-   "feed": {
-    "id": "tln-opinfo-344731-1",
-    "type": "ROAD_CLOSED",
-    "street": "Apteegi",
-    "start": "2026-09-22T20:31:00+03:00",
-    "end": "2026-12-27T17:00:00+02:00"
-   }
-  },
-  {
-   "id": "tln-opinfo-344732-1",
-   "status": "published",
-   "opinfo": {
-    "street": "Vene tn",
-    "address": "Vene tn",
-    "start": "2026-09-22T20:31:00+03:00",
-    "end": "2026-12-27T17:00:00+02:00",
-    "full_closure": true,
-    "url": "https://opinfo.tallinn.ee/menetlus/138939?objekt_id=344732"
-   },
-   "etak": {
-    "result": "sobitatud tänavaga 'Vene tänav' (40 m)"
-   },
-   "waze_map": {
-    "street": "Vene",
-    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.437510&lon=24.747202"
-   },
-   "feed": {
-    "id": "tln-opinfo-344732-1",
-    "type": "ROAD_CLOSED",
-    "street": "Vene",
-    "start": "2026-09-22T20:31:00+03:00",
-    "end": "2026-12-27T17:00:00+02:00"
-   }
   },
   {
    "id": "tln-opinfo-356904-1",

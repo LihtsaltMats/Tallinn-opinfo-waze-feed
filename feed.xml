@@ -1,38 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Source: opinfo.tallinn.ee. Road geometry: Eesti topograafia andmekogu, Maa- ja Ruumiamet (CC BY 4.0) -->
 <incidents>
-  <incident id="tln-opinfo-344731-1">
-    <creationtime>2026-09-24T19:47:06+03:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/138939?objekt_id=344731</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
-    <description>Tee ehitamine</description>
-    <street>Apteegi</street>
-    <polyline>59.437679 24.745976 59.437712 24.746227 59.437716 24.746414 59.437671 24.746708 59.437623 24.746975 59.437577 24.747192</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-09-22T20:31:00+03:00</starttime>
-    <endtime>2026-12-27T17:00:00+02:00</endtime>
-  </incident>
-  <incident id="tln-opinfo-344732-1">
-    <creationtime>2026-09-24T19:47:06+03:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/138939?objekt_id=344732</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
-    <description>Tee ehitamine</description>
-    <street>Vene</street>
-    <polyline>59.437251 24.746909 59.437560 24.747268</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-09-22T20:31:00+03:00</starttime>
-    <endtime>2026-12-27T17:00:00+02:00</endtime>
-  </incident>
   <incident id="tln-opinfo-345423-1">
     <creationtime>2026-10-27T19:31:20+02:00</creationtime>
     <source>
