@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T18:38:46+02:00",
+ "generated": "2026-12-23T18:44:05+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -42,6 +42,7 @@
    "feed": {
     "id": "tln-opinfo-356904-1",
     "type": "ROAD_CLOSED",
+    "description": "Ehitustööd",
     "street": "Lennuki",
     "start": "2026-11-22T17:00:00+02:00",
     "end": "2027-04-30T17:00:00+03:00"
@@ -68,6 +69,7 @@
    "feed": {
     "id": "tln-opinfo-345423-1",
     "type": "ROAD_CLOSED",
+    "description": "Kaevetöö",
     "street": "Rivi",
     "start": "2026-12-18T08:00:00+02:00",
     "end": "2026-12-25T08:00:00+02:00"
@@ -94,6 +96,7 @@
    "feed": {
     "id": "tln-opinfo-361516-1",
     "type": "ROAD_CLOSED",
+    "description": "Tõstetöö kraana või tõstukiga",
     "street": "Rutu",
     "start": "2026-12-28T09:30:00+02:00",
     "end": "2026-12-28T12:00:00+02:00"
@@ -126,6 +129,7 @@
      "tln-opinfo-354488-1-c"
     ],
     "type": "ROAD_CLOSED",
+    "description": "Head vana aasta lõppu! 🎆",
     "street": "Vabaduse väljak",
     "start": "2026-12-31T21:30:00+02:00",
     "end": "2027-01-01T01:30:00+02:00"
@@ -152,6 +156,7 @@
    "feed": {
     "id": "tln-opinfo-354490-1",
     "type": "ROAD_CLOSED",
+    "description": "Head vana aasta lõppu! 🎆",
     "street": "Roosikrantsi",
     "start": "2026-12-31T21:30:00+02:00",
     "end": "2027-01-01T01:30:00+02:00"
@@ -178,6 +183,7 @@
    "feed": {
     "id": "tln-opinfo-354491-1",
     "type": "ROAD_CLOSED",
+    "description": "Head vana aasta lõppu! 🎆",
     "street": "Suur-Karja",
     "start": "2026-12-31T21:30:00+02:00",
     "end": "2027-01-01T01:30:00+02:00"
@@ -208,6 +214,7 @@
      "tln-opinfo-354492-1-b"
     ],
     "type": "ROAD_CLOSED",
+    "description": "Head vana aasta lõppu! 🎆",
     "street": "Pärnu mnt",
     "start": "2026-12-31T21:30:00+02:00",
     "end": "2027-01-01T01:30:00+02:00"
@@ -234,6 +241,7 @@
    "feed": {
     "id": "tln-opinfo-354493-1",
     "type": "ROAD_CLOSED",
+    "description": "Head vana aasta lõppu! 🎆",
     "street": "Komandandi tee",
     "start": "2026-12-31T21:30:00+02:00",
     "end": "2027-01-01T01:30:00+02:00"
@@ -260,6 +268,7 @@
    "feed": {
     "id": "tln-opinfo-354494-1",
     "type": "ROAD_CLOSED",
+    "description": "Head vana aasta lõppu! 🎆",
     "street": "Estonia pst",
     "start": "2026-12-31T21:30:00+02:00",
     "end": "2027-01-01T01:30:00+02:00"
@@ -290,6 +299,7 @@
      "tln-opinfo-354496-1-b"
     ],
     "type": "ROAD_CLOSED",
+    "description": "Head vana aasta lõppu! 🎆",
     "street": "Kaarli pst",
     "start": "2026-12-31T21:30:00+02:00",
     "end": "2027-01-01T01:30:00+02:00"
