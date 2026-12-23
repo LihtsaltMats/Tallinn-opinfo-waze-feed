@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T12:38:36+02:00",
+ "generated": "2026-12-23T13:08:38+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -71,6 +71,202 @@
     "street": "Rivi",
     "start": "2026-12-18T08:00:00+02:00",
     "end": "2026-12-25T08:00:00+02:00"
+   }
+  },
+  {
+   "id": "tln-opinfo-354488-1",
+   "status": "published",
+   "opinfo": {
+    "street": "Vabaduse väljak",
+    "address": "Vabaduse väljak 8",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354488"
+   },
+   "etak": {
+    "result": "sobitatud tänavaga 'Vabaduse väljak' (169 m + 144 m + 92 m, mõlemad sõiduteed)"
+   },
+   "waze_map": {
+    "street": null,
+    "note": "Waze'i kaardil pole 50 m raadiuses sobivat tänavat",
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.433483&lon=24.744201"
+   },
+   "feed": {
+    "id": "tln-opinfo-354488-1",
+    "ids": [
+     "tln-opinfo-354488-1",
+     "tln-opinfo-354488-1-b",
+     "tln-opinfo-354488-1-c"
+    ],
+    "type": "ROAD_CLOSED",
+    "street": "Vabaduse väljak",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00"
+   }
+  },
+  {
+   "id": "tln-opinfo-354490-1",
+   "status": "published",
+   "opinfo": {
+    "street": "Roosikrantsi tn",
+    "address": "Roosikrantsi tn",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354490"
+   },
+   "etak": {
+    "result": "sobitatud tänavaga 'Roosikrantsi tänav' (40 m)"
+   },
+   "waze_map": {
+    "street": "Roosikrantsi",
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.432595&lon=24.743524"
+   },
+   "feed": {
+    "id": "tln-opinfo-354490-1",
+    "type": "ROAD_CLOSED",
+    "street": "Roosikrantsi",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00"
+   }
+  },
+  {
+   "id": "tln-opinfo-354491-1",
+   "status": "published",
+   "opinfo": {
+    "street": "Suur-Karja tn",
+    "address": "Suur-Karja tn",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354491"
+   },
+   "etak": {
+    "result": "sobitatud tänavaga 'Suur-Karja tänav' (73 m)"
+   },
+   "waze_map": {
+    "street": "Suur-Karja",
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.434535&lon=24.746643"
+   },
+   "feed": {
+    "id": "tln-opinfo-354491-1",
+    "type": "ROAD_CLOSED",
+    "street": "Suur-Karja",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00"
+   }
+  },
+  {
+   "id": "tln-opinfo-354492-1",
+   "status": "published",
+   "opinfo": {
+    "street": "Pärnu mnt",
+    "address": "Pärnu mnt",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354492"
+   },
+   "etak": {
+    "result": "sobitatud tänavaga 'Pärnu maantee' (611 m + 602 m, mõlemad sõiduteed)"
+   },
+   "waze_map": {
+    "street": "Pärnu mnt",
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.432355&lon=24.745849"
+   },
+   "feed": {
+    "id": "tln-opinfo-354492-1",
+    "ids": [
+     "tln-opinfo-354492-1",
+     "tln-opinfo-354492-1-b"
+    ],
+    "type": "ROAD_CLOSED",
+    "street": "Pärnu mnt",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00"
+   }
+  },
+  {
+   "id": "tln-opinfo-354493-1",
+   "status": "published",
+   "opinfo": {
+    "street": "Komandandi tee",
+    "address": "Komandandi tee",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354493"
+   },
+   "etak": {
+    "result": "sobitatud tänavaga 'Komandandi tee' (245 m)"
+   },
+   "waze_map": {
+    "street": "Komandandi tee",
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.434496&lon=24.741122"
+   },
+   "feed": {
+    "id": "tln-opinfo-354493-1",
+    "type": "ROAD_CLOSED",
+    "street": "Komandandi tee",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00"
+   }
+  },
+  {
+   "id": "tln-opinfo-354494-1",
+   "status": "published",
+   "opinfo": {
+    "street": "Estonia pst",
+    "address": "Estonia pst",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354494"
+   },
+   "etak": {
+    "result": "sobitatud tänavaga 'Estonia puiestee' (133 m)"
+   },
+   "waze_map": {
+    "street": "Estonia pst",
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.432923&lon=24.747190"
+   },
+   "feed": {
+    "id": "tln-opinfo-354494-1",
+    "type": "ROAD_CLOSED",
+    "street": "Estonia pst",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00"
+   }
+  },
+  {
+   "id": "tln-opinfo-354496-1",
+   "status": "published",
+   "opinfo": {
+    "street": "Kaarli pst",
+    "address": "Kaarli pst",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354496"
+   },
+   "etak": {
+    "result": "sobitatud tänavaga 'Kaarli puiestee' (218 m + 134 m, mõlemad sõiduteed)"
+   },
+   "waze_map": {
+    "street": "Kaarli pst",
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.432718&lon=24.742850"
+   },
+   "feed": {
+    "id": "tln-opinfo-354496-1",
+    "ids": [
+     "tln-opinfo-354496-1",
+     "tln-opinfo-354496-1-b"
+    ],
+    "type": "ROAD_CLOSED",
+    "street": "Kaarli pst",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00"
    }
   }
  ]
