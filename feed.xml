@@ -17,182 +17,6 @@
     <starttime>2026-12-18T08:00:00+02:00</starttime>
     <endtime>2026-12-25T08:00:00+02:00</endtime>
   </incident>
-  <incident id="tln-opinfo-354488-1">
-    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354488</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_EVENT</subtype>
-    <description>Head vana aasta lõppu! 🎆</description>
-    <street>Vabaduse väljak</street>
-    <polyline>59.433181 24.743592 59.433241 24.743597 59.433381 24.743610 59.433571 24.743615 59.433728 24.743620 59.433813 24.743623 59.434196 24.743647 59.434215 24.744637</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-31T21:30:00+02:00</starttime>
-    <endtime>2027-01-01T01:30:00+02:00</endtime>
-  </incident>
-  <incident id="tln-opinfo-354488-1-b">
-    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354488</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_EVENT</subtype>
-    <description>Head vana aasta lõppu! 🎆</description>
-    <street>Vabaduse väljak</street>
-    <polyline>59.432912 24.745305 59.432906 24.745194 59.432870 24.744472 59.432832 24.743868 59.432788 24.743555 59.433043 24.743584 59.433127 24.743590 59.433181 24.743592</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-31T21:30:00+02:00</starttime>
-    <endtime>2027-01-01T01:30:00+02:00</endtime>
-  </incident>
-  <incident id="tln-opinfo-354488-1-c">
-    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354488</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_EVENT</subtype>
-    <description>Head vana aasta lõppu! 🎆</description>
-    <street>Vabaduse väljak</street>
-    <polyline>59.433181 24.743592 59.433180 24.743653 59.433105 24.744643 59.433065 24.745201</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-31T21:30:00+02:00</starttime>
-    <endtime>2027-01-01T01:30:00+02:00</endtime>
-  </incident>
-  <incident id="tln-opinfo-354490-1">
-    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354490</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_EVENT</subtype>
-    <description>Head vana aasta lõppu! 🎆</description>
-    <street>Roosikrantsi</street>
-    <polyline>59.432419 24.743452 59.432591 24.743496 59.432774 24.743551</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-31T21:30:00+02:00</starttime>
-    <endtime>2027-01-01T01:30:00+02:00</endtime>
-  </incident>
-  <incident id="tln-opinfo-354491-1">
-    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354491</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_EVENT</subtype>
-    <description>Head vana aasta lõppu! 🎆</description>
-    <street>Suur-Karja</street>
-    <polyline>59.434216 24.746675 59.434410 24.746637 59.434469 24.746624 59.434816 24.746628 59.434870 24.746604</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-31T21:30:00+02:00</starttime>
-    <endtime>2027-01-01T01:30:00+02:00</endtime>
-  </incident>
-  <incident id="tln-opinfo-354492-1">
-    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354492</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_EVENT</subtype>
-    <description>Head vana aasta lõppu! 🎆</description>
-    <street>Pärnu mnt</street>
-    <polyline>59.429775 24.744147 59.429888 24.744314 59.430218 24.744876 59.430279 24.744978 59.430352 24.745101 59.430424 24.745209 59.430475 24.745265 59.430512 24.745300 59.430646 24.745347 59.430994 24.745457 59.431597 24.745639 59.432015 24.745766 59.432331 24.745869 59.432451 24.745894 59.432804 24.745946 59.432953 24.745969 59.433002 24.745975 59.433115 24.745994 59.433349 24.746087 59.433541 24.746198 59.433627 24.746250 59.433771 24.746369 59.433854 24.746459 59.434015 24.746669 59.434130 24.746878 59.434640 24.747800 59.434704 24.747920 59.434705 24.747920</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-31T21:30:00+02:00</starttime>
-    <endtime>2027-01-01T01:30:00+02:00</endtime>
-  </incident>
-  <incident id="tln-opinfo-354492-1-b">
-    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354492</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_EVENT</subtype>
-    <description>Head vana aasta lõppu! 🎆</description>
-    <street>Pärnu mnt</street>
-    <polyline>59.434743 24.747771 59.434561 24.747431 59.434197 24.746769 59.434150 24.746687 59.434086 24.746575 59.433933 24.746349 59.433764 24.746171 59.433582 24.746054 59.433306 24.745904 59.433023 24.745778 59.432935 24.745750 59.432681 24.745692 59.432100 24.745609 59.431892 24.745562 59.431421 24.745420 59.430928 24.745267 59.430619 24.745172 59.430539 24.745112 59.430452 24.745027 59.430320 24.744818 59.430294 24.744777 59.430045 24.744361 59.429882 24.744090</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-31T21:30:00+02:00</starttime>
-    <endtime>2027-01-01T01:30:00+02:00</endtime>
-  </incident>
-  <incident id="tln-opinfo-354493-1">
-    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354493</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_EVENT</subtype>
-    <description>Head vana aasta lõppu! 🎆</description>
-    <street>Komandandi tee</street>
-    <polyline>59.434777 24.739135 59.434742 24.739623 59.434658 24.740625 59.434626 24.740771 59.434621 24.740795 59.434426 24.741619 59.434269 24.742284 59.434156 24.742737 59.434174 24.742964 59.434182 24.743066 59.434185 24.743215</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-31T21:30:00+02:00</starttime>
-    <endtime>2027-01-01T01:30:00+02:00</endtime>
-  </incident>
-  <incident id="tln-opinfo-354494-1">
-    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354494</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_EVENT</subtype>
-    <description>Head vana aasta lõppu! 🎆</description>
-    <street>Estonia pst</street>
-    <polyline>59.432974 24.748429 59.432929 24.748298 59.432892 24.748139 59.432877 24.748061 59.432869 24.747984 59.432859 24.747820 59.432861 24.747752 59.432955 24.746215 59.432955 24.746144</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-31T21:30:00+02:00</starttime>
-    <endtime>2027-01-01T01:30:00+02:00</endtime>
-  </incident>
-  <incident id="tln-opinfo-354496-1">
-    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354496</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_EVENT</subtype>
-    <description>Head vana aasta lõppu! 🎆</description>
-    <street>Kaarli pst</street>
-    <polyline>59.432788 24.743555 59.432758 24.743394 59.432684 24.743091 59.432484 24.742305 59.432195 24.741220 59.432089 24.740806 59.431993 24.740469 59.431924 24.740253 59.431884 24.740154</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-31T21:30:00+02:00</starttime>
-    <endtime>2027-01-01T01:30:00+02:00</endtime>
-  </incident>
-  <incident id="tln-opinfo-354496-1-b">
-    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354496</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_EVENT</subtype>
-    <description>Head vana aasta lõppu! 🎆</description>
-    <street>Kaarli pst</street>
-    <polyline>59.432759 24.741422 59.432930 24.742080 59.433177 24.743072 59.433188 24.743194 59.433190 24.743342 59.433181 24.743591</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-31T21:30:00+02:00</starttime>
-    <endtime>2027-01-01T01:30:00+02:00</endtime>
-  </incident>
   <incident id="tln-opinfo-356904-1">
     <creationtime>2026-11-17T10:46:46+02:00</creationtime>
     <source>
@@ -208,5 +32,21 @@
     <direction>BOTH_DIRECTIONS</direction>
     <starttime>2026-11-22T17:00:00+02:00</starttime>
     <endtime>2027-04-30T17:00:00+03:00</endtime>
+  </incident>
+  <incident id="tln-opinfo-361516-1">
+    <creationtime>2026-08-25T10:19:17+03:00</creationtime>
+    <source>
+      <reference>opinfo.tallinn.ee</reference>
+      <name>Tallinna operatiivinfo</name>
+      <url>https://opinfo.tallinn.ee/menetlus/137999?objekt_id=361516</url>
+    </source>
+    <type>ROAD_CLOSED</type>
+    <subtype>ROAD_CLOSED_CONSTRUCTION</subtype>
+    <description>Tõstetöö kraana või tõstukiga</description>
+    <street>Rutu</street>
+    <polyline>59.436305 24.739264 59.436315 24.739167 59.436335 24.739016 59.436347 24.738568</polyline>
+    <direction>BOTH_DIRECTIONS</direction>
+    <starttime>2026-12-28T09:30:00+02:00</starttime>
+    <endtime>2026-12-28T12:00:00+02:00</endtime>
   </incident>
 </incidents>
