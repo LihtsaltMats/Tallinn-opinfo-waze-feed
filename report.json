@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T19:07:41+02:00",
+ "generated": "2026-12-23T20:07:44+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -73,6 +73,33 @@
     "street": "Rivi",
     "start": "2026-12-18T08:00:00+02:00",
     "end": "2026-12-25T08:00:00+02:00"
+   }
+  },
+  {
+   "id": "tln-opinfo-361520-1",
+   "status": "published",
+   "opinfo": {
+    "street": "Planeedi tn",
+    "address": "Planeedi tn",
+    "start": "2026-12-28T09:00:00+02:00",
+    "end": "2026-12-30T17:00:00+02:00",
+    "full_closure": true,
+    "url": "https://opinfo.tallinn.ee/menetlus/142738?objekt_id=361520"
+   },
+   "etak": {
+    "result": "sobitatud tänavaga 'Planeedi tänav' (57 m)"
+   },
+   "waze_map": {
+    "street": "Planeedi",
+    "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.423388&lon=24.740557"
+   },
+   "feed": {
+    "id": "tln-opinfo-361520-1",
+    "type": "ROAD_CLOSED",
+    "description": "Elektrikaabli paigaldamine",
+    "street": "Planeedi",
+    "start": "2026-12-28T09:00:00+02:00",
+    "end": "2026-12-30T17:00:00+02:00"
    }
   },
   {
