@@ -17,54 +17,6 @@
     <starttime>2026-12-18T08:00:00+02:00</starttime>
     <endtime>2026-12-25T08:00:00+02:00</endtime>
   </incident>
-  <incident id="tln-opinfo-354488-1">
-    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354488</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_EVENT</subtype>
-    <description>Head vana aasta lõppu! 🎆</description>
-    <street>Vabaduse väljak</street>
-    <polyline>59.433181 24.743592 59.433241 24.743597 59.433381 24.743610 59.433571 24.743615 59.433728 24.743620 59.433813 24.743623 59.434196 24.743647 59.434215 24.744637</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-31T21:30:00+02:00</starttime>
-    <endtime>2027-01-01T01:30:00+02:00</endtime>
-  </incident>
-  <incident id="tln-opinfo-354488-1-b">
-    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354488</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_EVENT</subtype>
-    <description>Head vana aasta lõppu! 🎆</description>
-    <street>Vabaduse väljak</street>
-    <polyline>59.432912 24.745305 59.432906 24.745194 59.432870 24.744472 59.432832 24.743868 59.432788 24.743555 59.433043 24.743584 59.433127 24.743590 59.433181 24.743592</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-31T21:30:00+02:00</starttime>
-    <endtime>2027-01-01T01:30:00+02:00</endtime>
-  </incident>
-  <incident id="tln-opinfo-354488-1-c">
-    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
-    <source>
-      <reference>opinfo.tallinn.ee</reference>
-      <name>Tallinna operatiivinfo</name>
-      <url>https://opinfo.tallinn.ee/menetlus/145204?objekt_id=354488</url>
-    </source>
-    <type>ROAD_CLOSED</type>
-    <subtype>ROAD_CLOSED_EVENT</subtype>
-    <description>Head vana aasta lõppu! 🎆</description>
-    <street>Vabaduse väljak</street>
-    <polyline>59.433181 24.743592 59.433180 24.743653 59.433105 24.744643 59.433065 24.745201</polyline>
-    <direction>BOTH_DIRECTIONS</direction>
-    <starttime>2026-12-31T21:30:00+02:00</starttime>
-    <endtime>2027-01-01T01:30:00+02:00</endtime>
-  </incident>
   <incident id="tln-opinfo-354490-1">
     <creationtime>2026-12-23T13:13:06+02:00</creationtime>
     <source>

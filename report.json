@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T18:44:05+02:00",
+ "generated": "2026-12-23T18:45:55+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -104,7 +104,7 @@
   },
   {
    "id": "tln-opinfo-354488-1",
-   "status": "published",
+   "status": "skipped",
    "opinfo": {
     "street": "Vabaduse väljak",
     "address": "Vabaduse väljak 8",
@@ -117,22 +117,15 @@
     "result": "sobitatud tänavaga 'Vabaduse väljak' (169 m + 144 m + 92 m, mõlemad sõiduteed)"
    },
    "waze_map": {
-    "street": null,
-    "note": "Waze'i kaardil pole 50 m raadiuses sobivat tänavat",
     "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.433483&lon=24.744201"
    },
-   "feed": {
-    "id": "tln-opinfo-354488-1",
-    "ids": [
-     "tln-opinfo-354488-1",
-     "tln-opinfo-354488-1-b",
-     "tln-opinfo-354488-1-c"
+   "feed": null,
+   "skip": {
+    "source": "Slack ❌",
+    "by": [
+     "UJG31K7PU"
     ],
-    "type": "ROAD_CLOSED",
-    "description": "Head vana aasta lõppu! 🎆",
-    "street": "Vabaduse väljak",
-    "start": "2026-12-31T21:30:00+02:00",
-    "end": "2027-01-01T01:30:00+02:00"
+    "at": "2026-12-23T18:45:55+02:00"
    }
   },
   {
