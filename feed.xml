@@ -18,7 +18,7 @@
     <endtime>2026-12-25T08:00:00+02:00</endtime>
   </incident>
   <incident id="tln-opinfo-354488-1">
-    <creationtime>2026-12-23T13:00:41+02:00</creationtime>
+    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
     <source>
       <reference>opinfo.tallinn.ee</reference>
       <name>Tallinna operatiivinfo</name>
@@ -34,7 +34,7 @@
     <endtime>2027-01-01T01:30:00+02:00</endtime>
   </incident>
   <incident id="tln-opinfo-354488-1-b">
-    <creationtime>2026-12-23T13:00:41+02:00</creationtime>
+    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
     <source>
       <reference>opinfo.tallinn.ee</reference>
       <name>Tallinna operatiivinfo</name>
@@ -50,7 +50,7 @@
     <endtime>2027-01-01T01:30:00+02:00</endtime>
   </incident>
   <incident id="tln-opinfo-354488-1-c">
-    <creationtime>2026-12-23T13:00:41+02:00</creationtime>
+    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
     <source>
       <reference>opinfo.tallinn.ee</reference>
       <name>Tallinna operatiivinfo</name>
@@ -66,7 +66,7 @@
     <endtime>2027-01-01T01:30:00+02:00</endtime>
   </incident>
   <incident id="tln-opinfo-354490-1">
-    <creationtime>2026-12-23T13:00:41+02:00</creationtime>
+    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
     <source>
       <reference>opinfo.tallinn.ee</reference>
       <name>Tallinna operatiivinfo</name>
@@ -82,7 +82,7 @@
     <endtime>2027-01-01T01:30:00+02:00</endtime>
   </incident>
   <incident id="tln-opinfo-354491-1">
-    <creationtime>2026-12-23T13:00:41+02:00</creationtime>
+    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
     <source>
       <reference>opinfo.tallinn.ee</reference>
       <name>Tallinna operatiivinfo</name>
@@ -98,7 +98,7 @@
     <endtime>2027-01-01T01:30:00+02:00</endtime>
   </incident>
   <incident id="tln-opinfo-354492-1">
-    <creationtime>2026-12-23T13:00:41+02:00</creationtime>
+    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
     <source>
       <reference>opinfo.tallinn.ee</reference>
       <name>Tallinna operatiivinfo</name>
@@ -114,7 +114,7 @@
     <endtime>2027-01-01T01:30:00+02:00</endtime>
   </incident>
   <incident id="tln-opinfo-354492-1-b">
-    <creationtime>2026-12-23T13:00:41+02:00</creationtime>
+    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
     <source>
       <reference>opinfo.tallinn.ee</reference>
       <name>Tallinna operatiivinfo</name>
@@ -130,7 +130,7 @@
     <endtime>2027-01-01T01:30:00+02:00</endtime>
   </incident>
   <incident id="tln-opinfo-354493-1">
-    <creationtime>2026-12-23T13:00:41+02:00</creationtime>
+    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
     <source>
       <reference>opinfo.tallinn.ee</reference>
       <name>Tallinna operatiivinfo</name>
@@ -146,7 +146,7 @@
     <endtime>2027-01-01T01:30:00+02:00</endtime>
   </incident>
   <incident id="tln-opinfo-354494-1">
-    <creationtime>2026-12-23T13:00:41+02:00</creationtime>
+    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
     <source>
       <reference>opinfo.tallinn.ee</reference>
       <name>Tallinna operatiivinfo</name>
@@ -162,7 +162,7 @@
     <endtime>2027-01-01T01:30:00+02:00</endtime>
   </incident>
   <incident id="tln-opinfo-354496-1">
-    <creationtime>2026-12-23T13:00:41+02:00</creationtime>
+    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
     <source>
       <reference>opinfo.tallinn.ee</reference>
       <name>Tallinna operatiivinfo</name>
@@ -178,7 +178,7 @@
     <endtime>2027-01-01T01:30:00+02:00</endtime>
   </incident>
   <incident id="tln-opinfo-354496-1-b">
-    <creationtime>2026-12-23T13:00:41+02:00</creationtime>
+    <creationtime>2026-12-23T13:13:06+02:00</creationtime>
     <source>
       <reference>opinfo.tallinn.ee</reference>
       <name>Tallinna operatiivinfo</name>
