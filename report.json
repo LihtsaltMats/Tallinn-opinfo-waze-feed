@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T18:48:41+02:00",
+ "generated": "2026-12-23T19:07:41+02:00",
  "source": "https://opinfo.tallinn.ee/objektid/xml/183ac3aa",
  "items": [
   {
@@ -104,7 +104,7 @@
   },
   {
    "id": "tln-opinfo-354488-1",
-   "status": "skipped",
+   "status": "published",
    "opinfo": {
     "street": "Vabaduse väljak",
     "address": "Vabaduse väljak 8",
@@ -117,20 +117,27 @@
     "result": "sobitatud tänavaga 'Vabaduse väljak' (169 m + 144 m + 92 m, mõlemad sõiduteed)"
    },
    "waze_map": {
+    "street": null,
+    "note": "Waze'i kaardil pole 50 m raadiuses sobivat tänavat",
     "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.433483&lon=24.744201"
    },
-   "feed": null,
-   "skip": {
-    "source": "Slack ❌",
-    "by": [
-     "UJG31K7PU"
+   "feed": {
+    "id": "tln-opinfo-354488-1",
+    "ids": [
+     "tln-opinfo-354488-1",
+     "tln-opinfo-354488-1-b",
+     "tln-opinfo-354488-1-c"
     ],
-    "at": "2026-12-23T18:48:41+02:00"
+    "type": "ROAD_CLOSED",
+    "description": "Head vana aasta lõppu! 🎆",
+    "street": "Vabaduse väljak",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00"
    }
   },
   {
    "id": "tln-opinfo-354490-1",
-   "status": "skipped",
+   "status": "published",
    "opinfo": {
     "street": "Roosikrantsi tn",
     "address": "Roosikrantsi tn",
@@ -146,18 +153,18 @@
     "street": "Roosikrantsi",
     "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.432595&lon=24.743524"
    },
-   "feed": null,
-   "skip": {
-    "source": "Slack ❌",
-    "by": [
-     "UJG31K7PU"
-    ],
-    "at": "2026-12-23T18:48:41+02:00"
+   "feed": {
+    "id": "tln-opinfo-354490-1",
+    "type": "ROAD_CLOSED",
+    "description": "Head vana aasta lõppu! 🎆",
+    "street": "Roosikrantsi",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00"
    }
   },
   {
    "id": "tln-opinfo-354491-1",
-   "status": "skipped",
+   "status": "published",
    "opinfo": {
     "street": "Suur-Karja tn",
     "address": "Suur-Karja tn",
@@ -173,18 +180,18 @@
     "street": "Suur-Karja",
     "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.434535&lon=24.746643"
    },
-   "feed": null,
-   "skip": {
-    "source": "Slack ❌",
-    "by": [
-     "UJG31K7PU"
-    ],
-    "at": "2026-12-23T18:48:41+02:00"
+   "feed": {
+    "id": "tln-opinfo-354491-1",
+    "type": "ROAD_CLOSED",
+    "description": "Head vana aasta lõppu! 🎆",
+    "street": "Suur-Karja",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00"
    }
   },
   {
    "id": "tln-opinfo-354492-1",
-   "status": "skipped",
+   "status": "published",
    "opinfo": {
     "street": "Pärnu mnt",
     "address": "Pärnu mnt",
@@ -200,18 +207,22 @@
     "street": "Pärnu mnt",
     "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.432355&lon=24.745849"
    },
-   "feed": null,
-   "skip": {
-    "source": "Slack ❌",
-    "by": [
-     "UJG31K7PU"
+   "feed": {
+    "id": "tln-opinfo-354492-1",
+    "ids": [
+     "tln-opinfo-354492-1",
+     "tln-opinfo-354492-1-b"
     ],
-    "at": "2026-12-23T18:48:41+02:00"
+    "type": "ROAD_CLOSED",
+    "description": "Head vana aasta lõppu! 🎆",
+    "street": "Pärnu mnt",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00"
    }
   },
   {
    "id": "tln-opinfo-354493-1",
-   "status": "skipped",
+   "status": "published",
    "opinfo": {
     "street": "Komandandi tee",
     "address": "Komandandi tee",
@@ -227,18 +238,18 @@
     "street": "Komandandi tee",
     "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.434496&lon=24.741122"
    },
-   "feed": null,
-   "skip": {
-    "source": "Slack ❌",
-    "by": [
-     "UJG31K7PU"
-    ],
-    "at": "2026-12-23T18:48:41+02:00"
+   "feed": {
+    "id": "tln-opinfo-354493-1",
+    "type": "ROAD_CLOSED",
+    "description": "Head vana aasta lõppu! 🎆",
+    "street": "Komandandi tee",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00"
    }
   },
   {
    "id": "tln-opinfo-354494-1",
-   "status": "skipped",
+   "status": "published",
    "opinfo": {
     "street": "Estonia pst",
     "address": "Estonia pst",
@@ -254,18 +265,18 @@
     "street": "Estonia pst",
     "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.432923&lon=24.747190"
    },
-   "feed": null,
-   "skip": {
-    "source": "Slack ❌",
-    "by": [
-     "UJG31K7PU"
-    ],
-    "at": "2026-12-23T18:48:41+02:00"
+   "feed": {
+    "id": "tln-opinfo-354494-1",
+    "type": "ROAD_CLOSED",
+    "description": "Head vana aasta lõppu! 🎆",
+    "street": "Estonia pst",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00"
    }
   },
   {
    "id": "tln-opinfo-354496-1",
-   "status": "skipped",
+   "status": "published",
    "opinfo": {
     "street": "Kaarli pst",
     "address": "Kaarli pst",
@@ -281,13 +292,17 @@
     "street": "Kaarli pst",
     "wme": "https://www.waze.com/en-GB/editor/?zoom=5&lat=59.432718&lon=24.742850"
    },
-   "feed": null,
-   "skip": {
-    "source": "Slack ❌",
-    "by": [
-     "UJG31K7PU"
+   "feed": {
+    "id": "tln-opinfo-354496-1",
+    "ids": [
+     "tln-opinfo-354496-1",
+     "tln-opinfo-354496-1-b"
     ],
-    "at": "2026-12-23T18:48:41+02:00"
+    "type": "ROAD_CLOSED",
+    "description": "Head vana aasta lõppu! 🎆",
+    "street": "Kaarli pst",
+    "start": "2026-12-31T21:30:00+02:00",
+    "end": "2027-01-01T01:30:00+02:00"
    }
   }
  ]
